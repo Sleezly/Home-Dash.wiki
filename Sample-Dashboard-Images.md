@@ -1,5 +1,3 @@
-Welcome to the Home-Dash wiki!
-
 Example Dashboard Images:
 <a href="https://imgur.com/BoltRzU"><img src="https://i.imgur.com/BoltRzU.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/6Dg5sXM"><img src="https://i.imgur.com/6Dg5sXM.png" title="source: imgur.com" /></a>
