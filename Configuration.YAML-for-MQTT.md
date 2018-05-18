@@ -1,7 +1,7 @@
 <br># MQTT
 <br>mqtt:
-<br>  
+<br>&nbsp;
 <br>mqtt_statestream:
-<br>  base_topic: homeassistant
-<br>  publish_attributes: false
-<br>  publish_timestamps: false
+<br>&nbsp;&nbsp;base_topic: homeassistant
+<br>&nbsp;&nbsp;publish_attributes: false
+<br>&nbsp;&nbsp;publish_timestamps: false
